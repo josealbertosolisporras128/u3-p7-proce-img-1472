@@ -2,6 +2,7 @@
 # ARCHIVO: funciones_frecuencia_1472.py
 # PROPÓSITO: Funciones compartidas (Caso 54: Camarógrafo + Umbral de Otsu)
 # =====================================================
+print("jose solis nc 1472")
 import numpy as np
 import cv2
 import os
@@ -59,3 +60,5 @@ def guardar_grafica(figura, nombre_archivo):
     ruta = os.path.join(carpeta, nombre_archivo)
     figura.savefig(ruta, dpi=150, bbox_inches="tight")
     print(f"✅ Imagen guardada correctamente en: {ruta}")
+
+print("jose solis nc 1472")

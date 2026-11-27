@@ -1,6 +1,7 @@
 # =====================================================
 # EJEMPLO 1: IMAGEN ORIGINAL (OTSU) Y ESPECTRO DE FRECUENCIA
 # =====================================================
+print("jose solis nc 1472")
 import matplotlib.pyplot as plt
 from funciones_frecuencia_1472 import (
     cargar_imagen,
@@ -33,3 +34,4 @@ ejes[1].axis("off")
 plt.tight_layout()
 guardar_grafica(figura, "01_imagen_y_espectro_1472.png")
 plt.show()
+print("jose solis nc 1472")

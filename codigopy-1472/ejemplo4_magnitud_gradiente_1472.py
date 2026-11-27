@@ -1,6 +1,7 @@
 # =====================================================
 # EJEMPLO 4: MAGNITUD DEL GRADIENTE (SOBEL X + SOBEL Y)
 # =====================================================
+print("jose solis nc 1472")
 import numpy as np
 import matplotlib.pyplot as plt
 from funciones_frecuencia_1472 import (
@@ -67,3 +68,4 @@ ejes[1, 2].axis("off")
 plt.tight_layout()
 guardar_grafica(figura, "04_comparacion_magnitud_gradiente_1472.png")
 plt.show()
+print("jose solis nc 1472")

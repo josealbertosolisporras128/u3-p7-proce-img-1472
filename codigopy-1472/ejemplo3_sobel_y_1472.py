@@ -1,6 +1,7 @@
 # =====================================================
 # EJEMPLO 3: SOBEL Y EN EL DOMINIO DE LA FRECUENCIA
 # =====================================================
+print("jose solis nc 1472")
 import numpy as np
 import matplotlib.pyplot as plt
 from funciones_frecuencia_1472 import (
@@ -40,3 +41,4 @@ ejes[2].axis("off")
 plt.tight_layout()
 guardar_grafica(figura, "03_sobel_y_1472.png")
 plt.show()
+print("jose solis nc 1472")
